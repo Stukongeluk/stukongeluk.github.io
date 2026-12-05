@@ -108,6 +108,14 @@ export class HomeComponent implements OnInit {
             name: 'Jimmy Nguyen',
             description,
             publisher: { '@id': 'https://jimmynguyen.nl/#person' }
+          },
+          {
+            '@type': 'Organization',
+            '@id': 'https://jimmynguyen.nl/#business',
+            name: 'Jimmy Nguyen Development',
+            url: 'https://jimmynguyen.nl/',
+            identifier: { '@type': 'PropertyValue', propertyID: 'KvK', value: '85014915' },
+            founder: { '@id': 'https://jimmynguyen.nl/#person' }
           }
         ]
       }
