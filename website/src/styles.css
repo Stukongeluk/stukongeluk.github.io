@@ -1087,7 +1087,8 @@ body.super-saiyan-mode .trunk::after {
   background: rgba(255, 226, 122, 0.55);
 }
 
-@media (max-width: 767px) {
+/* Below 1400px the text sits closer to the edge than a full trunk is wide */
+@media (max-width: 1399px) {
   .trunk {
     width: 44px;
     -webkit-mask-size: 44px 450px, 100% 100%;
