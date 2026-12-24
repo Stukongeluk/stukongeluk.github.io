@@ -44,7 +44,7 @@ export class TheHumanCSuiteDetailComponent implements OnInit {
             imageType: 'image/jpeg',
             imageAlt: 'The Human C-Suite write-up by Jimmy Nguyen, with the five C-suite agent characters',
             publishedTime: '2026-11-20T00:00:00Z',
-            modifiedTime: '2026-11-21T00:00:00Z',
+            modifiedTime: '2026-12-24T00:00:00Z',
             section: 'AI Agents & Leadership',
             tags: ['The Human C-Suite', 'AI Agent Skills', 'Claude Code', 'Gemini', 'MCP', 'Humane Leadership', 'Open Source'],
             jsonLd: {
